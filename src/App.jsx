@@ -1,14 +1,11 @@
-import Container from "./components/Container"
-import Home from "./pages/Home"
+import Home from "./pages/Home";
 
 const App = () => {
   return (
     <>
-      <Container>
-        <Home />
-      </Container>
+      <Home />
     </>
-  )
-}
+  );
+};
 
-export default App
+export default App;

@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+.screen-bg {
+  background-color: #111111;
+}
+
+.moveAni {
+  transition: transform .3s cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+
+.moveLateAni {
+  transition: transform .5s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
